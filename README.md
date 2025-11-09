@@ -29,3 +29,8 @@ The goal of this task is to create a **Chrome extension** that tracks time spent
 - **Chrome Extension APIs** – Tabs, Storage, Idle, Background scripts  
 - **Backend** – Node.js/Express or any preferred backend to store user data  
 
+photo=
+
+
+
+<img width="1280" height="800" alt="output" src="https://github.com/user-attachments/assets/f7a801e3-9c5d-4463-9cbe-324c1c275d53" />
